@@ -16,7 +16,8 @@ GET `/api/dogs/:id`
 * Fetch a specific dog's details.
 PUT `/api/dogs/:id` 
 * Update a specific dog's details.
-DELETE /api/dogs/:id: Delete a specific dog's profile.
+DELETE `/api/dogs/:id`
+Delete a specific dog's profile.
 ## Weight Entry Routes:
 GET `/api/dogs/:id/weights`
 * Fetch all weight entries for a specific dog.
