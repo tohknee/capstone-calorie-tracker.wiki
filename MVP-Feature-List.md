@@ -9,3 +9,9 @@ Create a feature where users can log the dog's food consumption. This would incl
 
 ## Calorie Intake Monitoring:
 Integrate a calorie tracking system to help users monitor the dog's daily calorie intake. This feature can calculate the calorie content based on the type and amount of food logged. Users can set daily calorie goals and track their dog's progress towards those goals.
+
+## BONUS Features:
+
+Integrate a search system that allows users to search for other pet profiles. They will be able to see other pet goals and meal logs.
+
+Integrate AWS to allow users to post photos of their dog meals, and for uploading photos for the user profile
