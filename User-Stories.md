@@ -25,32 +25,42 @@ So that I can test the site's features and functionality without needing to stop
 ## Log Out
 As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
 ## While on any page of the site:
-I can log out of my account and be redirected to a page displaying recent FauxTweets.
+I can log out of my account and be redirected to a page displaying recent Pets Profiles.
 So that I can easily log out to keep my information secure.
-## FauxTweets
+## Pet Profiles
 ## Create FauxTweets
-As a logged in user, I want to be able to post new FauxTweets.
-When I'm on the /new-fauxtweet page:
-I can write and submit a new FauxTweet.
-So that I can share my thoughts and memes with my friends.
-Viewing FauxTweets
-As a logged in or logged out user, I want to be able to view a selection of the most recent FauxTweets.
+As a logged in user, I want to be able to create a new Pet Profile.
+## When I'm on the /new-pet page:
+I can write and submit a new PetProfile.
+So that I can share my pet with the world.
+# Viewing Pet Profiles
+As a logged in or logged out user, I want to be able to view a selection of Pet Profiles.
 
-## When I'm on the /fauxtweets page:
-I can view the ten most recently posted FauxTweets.
-So that I can read and interact with the thoughts and memes of my friends.
+## When I'm on the /pets page:
+I can view the ten most recently posted PetProfiles.
+So that I can read and interact with the profiles of user created Pet Profiles.
 As a logged in or logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
 
 ## When I'm on the /pet/:id page:
-I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
-Updating FauxTweets
-As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-## When I'm on the /fauxtweets, /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Edit" to make permanent changes to FauxTweets I have posted.
-So that I can fix any errors I make in my FauxTweets.
-Deleting FauxTweets
-As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-## When I'm on the /fauxtweets, /fauxtweets/:id, or /users/:id/fauxtweets pages:
+I can view the content of the PetProfile, as well as the associated FauxStats and FauxGoals.
+So that I can read and interact with the information of the Pet Profile and see other pet activity.
+## Updating Pet Profile
+As a logged in user, I want to be able to edit my Pet Profile by clicking an Edit button associated with the Pet
+## When I'm on the /pets, /pet/:id, or /users/:id/pets pages:
+I can click "Edit" to make permanent changes to Pet Profile I have created.
+So that I can fix any errors I make in my Pet Profile.
+## Deleting Pet Profile
+As a logged in user, I want to be able to delete my Pet Profile by clicking a Delete button associated with the Pet Profile in the account page.
 I can click "Delete" to permanently delete a FauxTweet I have posted.
+So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
+## When I'm on the /pet/:id/meal-log page:
+I can view, add, update, delete my Pets daily meal history
+## Adding Meal log
+As a logged in user, I want to be able to add a meal to my Meal log by clicking a add meal button. A meal will consist of a amount by oz and will calculate the amount of calories based on the brand
+## Updating Meal Log
+As a logged in user, I want to be able to edit my Meal log by clicking an Edit button associated with the Pet
+## Deleting Pet Meal Log
+As a logged in user, I want to be able to delete my Pet Food Log by clicking a Delete button associated with the Pet meal entry in the account page.
+I can click "Delete" to permanently delete a Meal entry I have posted.
 So that when I realize I shouldn't have publicly said something, I can easily remove it.
