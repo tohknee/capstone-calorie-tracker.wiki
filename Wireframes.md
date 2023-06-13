@@ -1,7 +1,9 @@
 
-<img width="1440" alt="Screenshot 2023-06-12 at 11 06 20 PM" src="https://github.com/tohknee/capstone-calorie-tracker/assets/13267560/f594ae7e-a92f-4a40-bacd-e2442bedfd0e">
-<img width="1440" alt="Screenshot 2023-06-12 at 11 10 50 PM" src="https://github.com/tohknee/capstone-calorie-tracker/assets/13267560/9f43fbe6-dd85-4d24-a71e-6669205d15b1">
-<img width="1440" alt="Screenshot 2023-06-12 at 11 17 20 PM" src="https://github.com/tohknee/capstone-calorie-tracker/assets/13267560/95593905-583c-4ab2-9660-e05ddd1a55c9">
+<img width="1440" alt="Screenshot 2023-06-12 at 11 06 20 PM" src="https://github.com/tohknee/capstone-calorie-tracker/assets/13267560/0b08634c-db43-4ce4-8ef6-ba982356b988">
+<img width="1440" alt="Screenshot 2023-06-12 at 11 10 50 PM" src="https://github.com/tohknee/capstone-calorie-tracker/assets/13267560/4e2b4e25-49a3-4e23-b7df-717290c6a11e">
+<img width="1440" alt="Screenshot 2023-06-12 at 11 17 20 PM" src="https://github.com/tohknee/capstone-calorie-tracker/assets/13267560/9366909e-d237-4c60-8e3e-4f140ce7a4db">
+<img width="1440" alt="Screenshot 2023-06-13 at 12 03 58 PM" src="https://github.com/tohknee/capstone-calorie-tracker/assets/13267560/42392668-4444-4701-84f6-3a0580f0ec39">
+
 
 
 Front End Routes
