@@ -1,6 +1,6 @@
 ## User Routes:
-POST /api/users/signup: Create a new user account.
-POST /api/users/login: Authenticate a user and generate a session token.
+-POST /api/users/signup: Create a new user account.
+-POST /api/users/login: Authenticate a user and generate a session token.
 GET /api/users/logout: Log out the current user.
 ## Dog Routes:
 GET /api/dogs: Fetch all dogs associated with the logged-in user.
