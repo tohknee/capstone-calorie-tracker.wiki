@@ -1,6 +1,10 @@
+<img width="735" alt="Screenshot 2023-06-12 at 9 57 50 PM" src="https://github.com/tohknee/capstone-calorie-tracker/assets/13267560/6050580b-892c-4f78-8509-ea81748e8aa0">
+
 ## User Routes:
 -POST /api/users/signup: Create a new user account.
 -POST /api/users/login: Authenticate a user and generate a session token.
+
+
 GET /api/users/logout: Log out the current user.
 ## Dog Routes:
 GET /api/dogs: Fetch all dogs associated with the logged-in user.
